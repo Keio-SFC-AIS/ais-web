@@ -62,7 +62,7 @@ require_once __DIR__ . '/components/nav-bar.php';
                     <h2>Official Email</h2>
                 </div>
                 <p>For formal inquiries, collaborations, or university correspondences (Gakuji), email us:</p>
-                <span class="contact-link-text">ais-pub-group@keio.jp</span>
+                <span class="contact-link-text">ais-group@keio.jp</span>
             </a>
         </div>
 
